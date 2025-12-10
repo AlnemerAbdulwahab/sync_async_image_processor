@@ -1,0 +1,15 @@
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\bin\Debug\net6.0-windows\sync_async_image_processor.exe
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\bin\Debug\net6.0-windows\sync_async_image_processor.deps.json
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\bin\Debug\net6.0-windows\sync_async_image_processor.runtimeconfig.json
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\bin\Debug\net6.0-windows\sync_async_image_processor.dll
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\bin\Debug\net6.0-windows\sync_async_image_processor.pdb
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\obj\Debug\net6.0-windows\sync_async_image_processor.csproj.AssemblyReference.cache
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\obj\Debug\net6.0-windows\sync_async_image_processor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\obj\Debug\net6.0-windows\sync_async_image_processor.AssemblyInfoInputs.cache
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\obj\Debug\net6.0-windows\sync_async_image_processor.AssemblyInfo.cs
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\obj\Debug\net6.0-windows\sync_async_image_processor.csproj.CoreCompileInputs.cache
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\obj\Debug\net6.0-windows\sync_async_image_processor.dll
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\obj\Debug\net6.0-windows\refint\sync_async_image_processor.dll
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\obj\Debug\net6.0-windows\sync_async_image_processor.pdb
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\obj\Debug\net6.0-windows\sync_async_image_processor.genruntimeconfig.cache
+C:\Users\aan12\Desktop\PC\Github-AlnemerAbdulwahab\sync_async_image_processor\sync_async_image_processor\obj\Debug\net6.0-windows\ref\sync_async_image_processor.dll
