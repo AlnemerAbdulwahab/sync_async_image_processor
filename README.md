@@ -1,2 +1,2 @@
-# sync-async-image-processor
-sync-async-image-processor
+# sync_async_image_processor
+sync_async_image_processor
